@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-* I am a researcher at Google DeepMind <a href="https://deepmind.google/"><img width="20px" src="https://fxiao.me/images/GDMLogo.png" alt="DeepMind Logo"></a>, where I co-lead the following two initiatives: post-training cyber capability for Gemini ([link](https://deepmind.google/models/gemini/cyber/)) and designing in-/out-of-model mitigations to prevent cybersecurity misuse in mainline Gemini. I share my findings with IEEE S&P, USENIX SEC, ACM CCS, BlackHat USA, etc.
+* I am a researcher at Google DeepMind <a href="https://deepmind.google/"><img width="20px" src="https://fxiao.me/images/GDMLogo.png" alt="DeepMind Logo"></a>, where I co-lead the following two initiatives: post-training cyber capability for Gemini ([link]([https://deepmind.google/models/gemini/cyber/](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/))) and designing in-/out-of-model mitigations to prevent cybersecurity misuse in mainline Gemini. I share my findings with IEEE S&P, USENIX SEC, ACM CCS, BlackHat USA, etc.
 
 Community Services
 =====
@@ -21,6 +21,8 @@ Community Services
 
 Recent News
 =====
+* Dec 2026. We launched Gemini Titanium, setting a new state of the art in AI cybersecurity! Congratulations to the team!
+
 * Nov 2026. We launched Gemini 4 Carbon, the new AI cybersecurity frontier! 
 
 * Sep 2026. We launched Gemini Flash 3.8 and Gemini 3.8 Flash Cyber! Congratulations to the team!
